@@ -1,0 +1,94 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightcoral;
+    
+        /* background-image:url(love.webp);  */
+       /* background-color:lightblue; */
+       background-size: cover;
+       background-position:center ;
+       /* width: 100%; */
+       box-sizing: content-box;  
+       font-family: Arial, sans-serif;
+     
+}
+
+
+header{
+
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background:#f2f2f2;
+    color:#333;
+    margin-top: 0px;
+    font-weight: bold;
+    font-size: larger;
+    text-align: center;
+    display: flex;
+}
+nav a{
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.Logo{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header a{
+    text-align: justify;
+    font-size: medium;
+    font-weight: 60px;
+    color: black;
+    text-decoration: none;
+    padding: 20px;
+}
+
+
+.about{
+    width: 100%;
+    height: 100%;
+    margin-top: 20PX;
+
+}
+
+h1{
+    text-align: center;
+}
+p{
+    color:black;
+    font-family: bold;
+  font-size: larger;
+}
+footer{
+    background:#f2f2f2;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 600px;
+    
+    /* width: 1000px; */
+}
+
+img{
+width: 400px;
+margin-top: 0 auto;
+height: auto;
+border-radius: 10px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+margin-top: 100px;
+
+}
+.F{
+    margin-top: 40PX;
+    font-size: 25px;
+    font-weight: bold;
+}
